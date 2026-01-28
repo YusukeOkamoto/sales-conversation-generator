@@ -1,0 +1,19 @@
+# 生成物
+output/
+
+# Claude Code
+.claude/
+
+# Mac
+.DS_Store
+
+# エディタ
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# AWS認証情報（誤ってコミットしないように）
+.aws/
+credentials

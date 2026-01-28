@@ -1,0 +1,22 @@
+# 会話順序定義
+# 形式: ファイル名 voice-id
+sales_01_greeting.ssml Kazuha
+buyer_01_situation.ssml Takumi
+sales_02_product_intro.ssml Kazuha
+buyer_02_requirements.ssml Takumi
+sales_03_feature_motor.ssml Kazuha
+buyer_03_question_drive.ssml Takumi
+sales_04_maintenance.ssml Kazuha
+buyer_04_question_lifespan.ssml Takumi
+sales_05_lifespan.ssml Kazuha
+buyer_05_question_price.ssml Takumi
+sales_06_price_roi.ssml Kazuha
+buyer_06_confirm_roi.ssml Takumi
+sales_07_effectiveness.ssml Kazuha
+buyer_07_request_quote.ssml Takumi
+sales_08_quote_promise.ssml Kazuha
+buyer_08_small_talk.ssml Takumi
+sales_09_closing.ssml Kazuha
+sales_10_dinner_invitation.ssml Kazuha
+buyer_09_decline_dinner.ssml Takumi
+sales_11_farewell.ssml Kazuha
